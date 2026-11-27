@@ -1,0 +1,3 @@
+dependencies:
+  idf: ">=5.5"
+  espressif/esp_twai_mcp2515: "^0.1.0"
